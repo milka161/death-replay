@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "deathreplay.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CameraMixin", "DeathScreenMixin", "HudMixin", "LevelExtractorMixin", "LevelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

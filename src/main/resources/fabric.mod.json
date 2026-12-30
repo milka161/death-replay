@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "deathreplay",
+  "version": "${version}",
+  "name": "Death Replay",
+  "description": "Shows the last ten seconds before you died, seen from outside. Client only.",
+  "authors": [
+    "milka161"
+  ],
+  "contact": {
+    "sources": "https://github.com/milka161/death-replay"
+  },
+  "license": "MIT",
+  "icon": "assets/deathreplay/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "deathreplay.DeathReplay"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "deathreplay.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
