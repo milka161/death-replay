@@ -1,10 +1,19 @@
-# Death Replay
+<h1 align="center">Death Replay</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Minecraft-26.2-62B47A?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Fabric-client--side-DBB18C?style=for-the-badge">
+  <img src="https://img.shields.io/github/v/release/milka161/death-replay?style=for-the-badge&color=8b5cf6&label=release">
+  <img src="https://img.shields.io/github/license/milka161/death-replay?style=for-the-badge&color=blue">
+</p>
 
 You died, but how? This mod shows the last seconds again from the outside, in slow motion at the end. For Minecraft 26.2 (Fabric).
 
 It is client side only. The server does not need the mod.
 
-![A replay: a player fights a zombie while a creeper walks up from behind and explodes](docs/demo.gif)
+<p align="center">
+  <img src="docs/demo.gif" width="90%" alt="A replay: a player fights a zombie while a creeper walks up from behind and explodes">
+</p>
 
 ## Install
 
